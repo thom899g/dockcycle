@@ -1,0 +1,2 @@
+received_at,supplier,thread_or_url,model_family,store_skus,exact_fit_confirmed,installed_photos,supplier_sku_ids,single_order_dropship,blind_packaging,no_supplier_insert,no_manufacturer_logos,order_method,tracking_method,returns_policy,sample_available,moq,unit_price,shipping_quote,score,status,next_action,notes
+TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,needs_reply,"Paste supplier reply here and score with operations/supplier-selection-rubric.md","Do not enable checkout until hard gates pass."

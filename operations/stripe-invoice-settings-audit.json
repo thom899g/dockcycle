@@ -1,0 +1,132 @@
+{
+  "updatedAt": "2026-06-16T15:02:46.887Z",
+  "mode": "live",
+  "updated": [
+    {
+      "sku": "DC-RR-QREVO-ANNUAL",
+      "paymentLinkId": "plink_1TiyB6FlTtGrw8hlqcswJSRQ",
+      "invoiceCreationEnabled": true,
+      "productName": "Annual maintenance kit",
+      "modelKey": "roborock-qrevo"
+    },
+    {
+      "sku": "DC-RR-S8MAX-ANNUAL",
+      "paymentLinkId": "plink_1TiyB7FlTtGrw8hlZbV3FEk2",
+      "invoiceCreationEnabled": true,
+      "productName": "Annual maintenance kit",
+      "modelKey": "roborock-s8"
+    },
+    {
+      "sku": "DC-RR-SAROS-ANNUAL",
+      "paymentLinkId": "plink_1TiyB8FlTtGrw8hlsWh2ZWiQ",
+      "invoiceCreationEnabled": true,
+      "productName": "Annual maintenance kit",
+      "modelKey": "roborock-saros"
+    },
+    {
+      "sku": "DC-DR-L10S-ANNUAL",
+      "paymentLinkId": "plink_1TiyB9FlTtGrw8hlqj1DiMg2",
+      "invoiceCreationEnabled": true,
+      "productName": "Annual maintenance kit",
+      "modelKey": "dreame-l10s"
+    },
+    {
+      "sku": "DC-DR-X40-ANNUAL",
+      "paymentLinkId": "plink_1TiyBAFlTtGrw8hlC6obh6lE",
+      "invoiceCreationEnabled": true,
+      "productName": "Annual maintenance kit",
+      "modelKey": "dreame-x40"
+    },
+    {
+      "sku": "DC-EU-X10-ANNUAL",
+      "paymentLinkId": "plink_1TiyBBFlTtGrw8hlX0l8WEwU",
+      "invoiceCreationEnabled": true,
+      "productName": "Annual maintenance kit",
+      "modelKey": "eufy-x10"
+    },
+    {
+      "sku": "DC-RR-QREVO-BAG12",
+      "paymentLinkId": "plink_1TiyBCFlTtGrw8hlKMQ2XBF5",
+      "invoiceCreationEnabled": true,
+      "productName": "12-pack dock dust bags",
+      "modelKey": "roborock-qrevo"
+    },
+    {
+      "sku": "DC-RR-S8MAX-BAG12",
+      "paymentLinkId": "plink_1TiyBDFlTtGrw8hlJuZQKByn",
+      "invoiceCreationEnabled": true,
+      "productName": "12-pack dock dust bags",
+      "modelKey": "roborock-s8"
+    },
+    {
+      "sku": "DC-RR-SAROS-BAG12",
+      "paymentLinkId": "plink_1TiyBDFlTtGrw8hl5eicPuOs",
+      "invoiceCreationEnabled": true,
+      "productName": "12-pack dock dust bags",
+      "modelKey": "roborock-saros"
+    },
+    {
+      "sku": "DC-DR-L10S-BAG12",
+      "paymentLinkId": "plink_1TiyBEFlTtGrw8hl2h4cFKZn",
+      "invoiceCreationEnabled": true,
+      "productName": "12-pack dock dust bags",
+      "modelKey": "dreame-l10s"
+    },
+    {
+      "sku": "DC-DR-X40-BAG12",
+      "paymentLinkId": "plink_1TiyBFFlTtGrw8hlGcj8eAYd",
+      "invoiceCreationEnabled": true,
+      "productName": "12-pack dock dust bags",
+      "modelKey": "dreame-x40"
+    },
+    {
+      "sku": "DC-EU-X10-BAG12",
+      "paymentLinkId": "plink_1TiyBGFlTtGrw8hlu3ZqZZB0",
+      "invoiceCreationEnabled": true,
+      "productName": "12-pack dock dust bags",
+      "modelKey": "eufy-x10"
+    },
+    {
+      "sku": "DC-RR-QREVO-REFRESH",
+      "paymentLinkId": "plink_1TiyBHFlTtGrw8hlIEuRh2mq",
+      "invoiceCreationEnabled": true,
+      "productName": "Filter and brush refresh",
+      "modelKey": "roborock-qrevo"
+    },
+    {
+      "sku": "DC-RR-S8MAX-REFRESH",
+      "paymentLinkId": "plink_1TiyBIFlTtGrw8hlrsa6xh7N",
+      "invoiceCreationEnabled": true,
+      "productName": "Filter and brush refresh",
+      "modelKey": "roborock-s8"
+    },
+    {
+      "sku": "DC-RR-SAROS-REFRESH",
+      "paymentLinkId": "plink_1TiyBJFlTtGrw8hlenItPXI5",
+      "invoiceCreationEnabled": true,
+      "productName": "Filter and brush refresh",
+      "modelKey": "roborock-saros"
+    },
+    {
+      "sku": "DC-DR-L10S-REFRESH",
+      "paymentLinkId": "plink_1TiyBKFlTtGrw8hl961Q3wOn",
+      "invoiceCreationEnabled": true,
+      "productName": "Filter and brush refresh",
+      "modelKey": "dreame-l10s"
+    },
+    {
+      "sku": "DC-DR-X40-REFRESH",
+      "paymentLinkId": "plink_1TiyBLFlTtGrw8hlExoAvJMc",
+      "invoiceCreationEnabled": true,
+      "productName": "Filter and brush refresh",
+      "modelKey": "dreame-x40"
+    },
+    {
+      "sku": "DC-EU-X10-REFRESH",
+      "paymentLinkId": "plink_1TiyBMFlTtGrw8hl2xdYjDzD",
+      "invoiceCreationEnabled": true,
+      "productName": "Filter and brush refresh",
+      "modelKey": "eufy-x10"
+    }
+  ]
+}

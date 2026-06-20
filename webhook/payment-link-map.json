@@ -1,0 +1,186 @@
+{
+  "createdAt": "2026-06-16T14:41:23.574Z",
+  "mode": "live",
+  "byPaymentLinkId": {
+    "plink_1TiyB6FlTtGrw8hlqcswJSRQ": {
+      "sku": "DC-RR-QREVO-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "roborock-qrevo",
+      "modelLabel": "Roborock Qrevo series",
+      "amount": 3299,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyB6FlTtGrw8hlqcswJSRQ",
+      "paymentLinkUrl": "https://buy.stripe.com/8x200jgqt0H3eTa4dA8IU1S"
+    },
+    "plink_1TiyB7FlTtGrw8hlZbV3FEk2": {
+      "sku": "DC-RR-S8MAX-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "roborock-s8",
+      "modelLabel": "Roborock S8 Max Ultra",
+      "amount": 3299,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyB7FlTtGrw8hlZbV3FEk2",
+      "paymentLinkUrl": "https://buy.stripe.com/dRm9AT7TX9dzdP6bG28IU1T"
+    },
+    "plink_1TiyB8FlTtGrw8hlsWh2ZWiQ": {
+      "sku": "DC-RR-SAROS-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "roborock-saros",
+      "modelLabel": "Roborock Saros / QV35",
+      "amount": 3299,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyB8FlTtGrw8hlsWh2ZWiQ",
+      "paymentLinkUrl": "https://buy.stripe.com/bJeeVdcad9dz12kaBY8IU1U"
+    },
+    "plink_1TiyB9FlTtGrw8hlqj1DiMg2": {
+      "sku": "DC-DR-L10S-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "dreame-l10s",
+      "modelLabel": "Dreame L10s / L20 Ultra",
+      "amount": 3299,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyB9FlTtGrw8hlqj1DiMg2",
+      "paymentLinkUrl": "https://buy.stripe.com/6oU00j5LP61n7qIbG28IU1V"
+    },
+    "plink_1TiyBAFlTtGrw8hlC6obh6lE": {
+      "sku": "DC-DR-X40-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "dreame-x40",
+      "modelLabel": "Dreame L40 / X40 Ultra",
+      "amount": 3299,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBAFlTtGrw8hlC6obh6lE",
+      "paymentLinkUrl": "https://buy.stripe.com/dRm8wP1vz2Pb5iAh0m8IU1W"
+    },
+    "plink_1TiyBBFlTtGrw8hlX0l8WEwU": {
+      "sku": "DC-EU-X10-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "eufy-x10",
+      "modelLabel": "Eufy X10 Pro Omni",
+      "amount": 3299,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBBFlTtGrw8hlX0l8WEwU",
+      "paymentLinkUrl": "https://buy.stripe.com/3cI4gz6PTahD6mEbG28IU1X"
+    },
+    "plink_1TiyBCFlTtGrw8hlKMQ2XBF5": {
+      "sku": "DC-RR-QREVO-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "roborock-qrevo",
+      "modelLabel": "Roborock Qrevo series",
+      "amount": 1899,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBCFlTtGrw8hlKMQ2XBF5",
+      "paymentLinkUrl": "https://buy.stripe.com/28EbJ17TX1L7h1ibG28IU1Y"
+    },
+    "plink_1TiyBDFlTtGrw8hlJuZQKByn": {
+      "sku": "DC-RR-S8MAX-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "roborock-s8",
+      "modelLabel": "Roborock S8 Max Ultra",
+      "amount": 1899,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBDFlTtGrw8hlJuZQKByn",
+      "paymentLinkUrl": "https://buy.stripe.com/8x27sL3DH0H35iA8tQ8IU1Z"
+    },
+    "plink_1TiyBDFlTtGrw8hl5eicPuOs": {
+      "sku": "DC-RR-SAROS-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "roborock-saros",
+      "modelLabel": "Roborock Saros / QV35",
+      "amount": 1899,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBDFlTtGrw8hl5eicPuOs",
+      "paymentLinkUrl": "https://buy.stripe.com/9B67sL0rv61n9yQcK68IU20"
+    },
+    "plink_1TiyBEFlTtGrw8hl2h4cFKZn": {
+      "sku": "DC-DR-L10S-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "dreame-l10s",
+      "modelLabel": "Dreame L10s / L20 Ultra",
+      "amount": 1899,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBEFlTtGrw8hl2h4cFKZn",
+      "paymentLinkUrl": "https://buy.stripe.com/28EbJ11vzblHeTa5hE8IU21"
+    },
+    "plink_1TiyBFFlTtGrw8hlGcj8eAYd": {
+      "sku": "DC-DR-X40-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "dreame-x40",
+      "modelLabel": "Dreame L40 / X40 Ultra",
+      "amount": 1899,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBFFlTtGrw8hlGcj8eAYd",
+      "paymentLinkUrl": "https://buy.stripe.com/8x200jfmp9dz12k11o8IU22"
+    },
+    "plink_1TiyBGFlTtGrw8hlu3ZqZZB0": {
+      "sku": "DC-EU-X10-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "eufy-x10",
+      "modelLabel": "Eufy X10 Pro Omni",
+      "amount": 1899,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBGFlTtGrw8hlu3ZqZZB0",
+      "paymentLinkUrl": "https://buy.stripe.com/4gM5kD4HLahDaCU6lI8IU23"
+    },
+    "plink_1TiyBHFlTtGrw8hlIEuRh2mq": {
+      "sku": "DC-RR-QREVO-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "roborock-qrevo",
+      "modelLabel": "Roborock Qrevo series",
+      "amount": 1699,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBHFlTtGrw8hlIEuRh2mq",
+      "paymentLinkUrl": "https://buy.stripe.com/9B64gzeil75r8uM6lI8IU24"
+    },
+    "plink_1TiyBIFlTtGrw8hlrsa6xh7N": {
+      "sku": "DC-RR-S8MAX-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "roborock-s8",
+      "modelLabel": "Roborock S8 Max Ultra",
+      "amount": 1699,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBIFlTtGrw8hlrsa6xh7N",
+      "paymentLinkUrl": "https://buy.stripe.com/5kQaEXgqtgG1cL2aBY8IU25"
+    },
+    "plink_1TiyBJFlTtGrw8hlenItPXI5": {
+      "sku": "DC-RR-SAROS-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "roborock-saros",
+      "modelLabel": "Roborock Saros / QV35",
+      "amount": 1699,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBJFlTtGrw8hlenItPXI5",
+      "paymentLinkUrl": "https://buy.stripe.com/cNidR98Y1fBXeTaaBY8IU26"
+    },
+    "plink_1TiyBKFlTtGrw8hl961Q3wOn": {
+      "sku": "DC-DR-L10S-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "dreame-l10s",
+      "modelLabel": "Dreame L10s / L20 Ultra",
+      "amount": 1699,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBKFlTtGrw8hl961Q3wOn",
+      "paymentLinkUrl": "https://buy.stripe.com/8x24gzgqtgG13asaBY8IU27"
+    },
+    "plink_1TiyBLFlTtGrw8hlExoAvJMc": {
+      "sku": "DC-DR-X40-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "dreame-x40",
+      "modelLabel": "Dreame L40 / X40 Ultra",
+      "amount": 1699,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBLFlTtGrw8hlExoAvJMc",
+      "paymentLinkUrl": "https://buy.stripe.com/8x27sL6PT61n6mE8tQ8IU28"
+    },
+    "plink_1TiyBMFlTtGrw8hl2xdYjDzD": {
+      "sku": "DC-EU-X10-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "eufy-x10",
+      "modelLabel": "Eufy X10 Pro Omni",
+      "amount": 1699,
+      "currency": "usd",
+      "paymentLinkId": "plink_1TiyBMFlTtGrw8hl2xdYjDzD",
+      "paymentLinkUrl": "https://buy.stripe.com/14AfZh5LPfBX9yQ25s8IU29"
+    }
+  }
+}

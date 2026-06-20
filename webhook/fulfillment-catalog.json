@@ -1,0 +1,463 @@
+{
+  "updatedAt": "2026-06-16T20:56:24Z",
+  "mode": "live",
+  "guardrail": "Automatic fulfillment only runs when fulfillmentEnabled is true, stockStatus is in_stock, supplier mapping is present, and supplier paymentMode is configured.",
+  "bySku": {
+    "DC-DR-L10S-ANNUAL": {
+      "storeSku": "DC-DR-L10S-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "dreame-l10s",
+      "modelLabel": "Dreame L10s / L20 Ultra",
+      "quantity": 1,
+      "kitContents": [
+        "dock dust bags",
+        "HEPA-style filters",
+        "side brushes",
+        "mop pads",
+        "detail cleaning brush",
+        "model-specific reorder insert"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-DR-L10S-BAG12": {
+      "storeSku": "DC-DR-L10S-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "dreame-l10s",
+      "modelLabel": "Dreame L10s / L20 Ultra",
+      "quantity": 1,
+      "kitContents": [
+        "12 compatible auto-empty dock dust bags"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-DR-L10S-REFRESH": {
+      "storeSku": "DC-DR-L10S-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "dreame-l10s",
+      "modelLabel": "Dreame L10s / L20 Ultra",
+      "quantity": 1,
+      "kitContents": [
+        "HEPA-style filters",
+        "side brushes",
+        "detail cleaning brush"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-DR-X40-ANNUAL": {
+      "storeSku": "DC-DR-X40-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "dreame-x40",
+      "modelLabel": "Dreame L40 / X40 Ultra",
+      "quantity": 1,
+      "kitContents": [
+        "dock dust bags",
+        "HEPA-style filters",
+        "side brushes",
+        "mop pads",
+        "detail cleaning brush",
+        "model-specific reorder insert"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-DR-X40-BAG12": {
+      "storeSku": "DC-DR-X40-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "dreame-x40",
+      "modelLabel": "Dreame L40 / X40 Ultra",
+      "quantity": 1,
+      "kitContents": [
+        "12 compatible auto-empty dock dust bags"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-DR-X40-REFRESH": {
+      "storeSku": "DC-DR-X40-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "dreame-x40",
+      "modelLabel": "Dreame L40 / X40 Ultra",
+      "quantity": 1,
+      "kitContents": [
+        "HEPA-style filters",
+        "side brushes",
+        "detail cleaning brush"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-EU-X10-ANNUAL": {
+      "storeSku": "DC-EU-X10-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "eufy-x10",
+      "modelLabel": "Eufy X10 Pro Omni",
+      "quantity": 1,
+      "kitContents": [
+        "dock dust bags",
+        "HEPA-style filters",
+        "side brushes",
+        "mop pads",
+        "detail cleaning brush",
+        "model-specific reorder insert"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-EU-X10-BAG12": {
+      "storeSku": "DC-EU-X10-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "eufy-x10",
+      "modelLabel": "Eufy X10 Pro Omni",
+      "quantity": 1,
+      "kitContents": [
+        "12 compatible auto-empty dock dust bags"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-EU-X10-REFRESH": {
+      "storeSku": "DC-EU-X10-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "eufy-x10",
+      "modelLabel": "Eufy X10 Pro Omni",
+      "quantity": 1,
+      "kitContents": [
+        "HEPA-style filters",
+        "side brushes",
+        "detail cleaning brush"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-RR-QREVO-ANNUAL": {
+      "storeSku": "DC-RR-QREVO-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "roborock-qrevo",
+      "modelLabel": "Roborock Qrevo series",
+      "quantity": 1,
+      "kitContents": [
+        "dock dust bags",
+        "HEPA-style filters",
+        "side brushes",
+        "mop pads",
+        "detail cleaning brush",
+        "model-specific reorder insert"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-RR-QREVO-BAG12": {
+      "storeSku": "DC-RR-QREVO-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "roborock-qrevo",
+      "modelLabel": "Roborock Qrevo series",
+      "quantity": 1,
+      "kitContents": [
+        "12 compatible auto-empty dock dust bags"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-RR-QREVO-REFRESH": {
+      "storeSku": "DC-RR-QREVO-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "roborock-qrevo",
+      "modelLabel": "Roborock Qrevo series",
+      "quantity": 1,
+      "kitContents": [
+        "HEPA-style filters",
+        "side brushes",
+        "detail cleaning brush"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-RR-S8MAX-ANNUAL": {
+      "storeSku": "DC-RR-S8MAX-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "roborock-s8",
+      "modelLabel": "Roborock S8 Max Ultra",
+      "quantity": 1,
+      "kitContents": [
+        "dock dust bags",
+        "HEPA-style filters",
+        "side brushes",
+        "mop pads",
+        "detail cleaning brush",
+        "model-specific reorder insert"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-RR-S8MAX-BAG12": {
+      "storeSku": "DC-RR-S8MAX-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "roborock-s8",
+      "modelLabel": "Roborock S8 Max Ultra",
+      "quantity": 1,
+      "kitContents": [
+        "12 compatible auto-empty dock dust bags"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-RR-S8MAX-REFRESH": {
+      "storeSku": "DC-RR-S8MAX-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "roborock-s8",
+      "modelLabel": "Roborock S8 Max Ultra",
+      "quantity": 1,
+      "kitContents": [
+        "HEPA-style filters",
+        "side brushes",
+        "detail cleaning brush"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-RR-SAROS-ANNUAL": {
+      "storeSku": "DC-RR-SAROS-ANNUAL",
+      "productName": "Annual maintenance kit",
+      "modelKey": "roborock-saros",
+      "modelLabel": "Roborock Saros / QV35",
+      "quantity": 1,
+      "kitContents": [
+        "dock dust bags",
+        "HEPA-style filters",
+        "side brushes",
+        "mop pads",
+        "detail cleaning brush",
+        "model-specific reorder insert"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-RR-SAROS-BAG12": {
+      "storeSku": "DC-RR-SAROS-BAG12",
+      "productName": "12-pack dock dust bags",
+      "modelKey": "roborock-saros",
+      "modelLabel": "Roborock Saros / QV35",
+      "quantity": 1,
+      "kitContents": [
+        "12 compatible auto-empty dock dust bags"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    },
+    "DC-RR-SAROS-REFRESH": {
+      "storeSku": "DC-RR-SAROS-REFRESH",
+      "productName": "Filter and brush refresh",
+      "modelKey": "roborock-saros",
+      "modelLabel": "Roborock Saros / QV35",
+      "quantity": 1,
+      "kitContents": [
+        "HEPA-style filters",
+        "side brushes",
+        "detail cleaning brush"
+      ],
+      "fulfillmentEnabled": false,
+      "supplier": {
+        "provider": null,
+        "productId": null,
+        "variantId": null,
+        "sku": null,
+        "shipFrom": "China warehouse",
+        "shipMethod": "tracked economy",
+        "paymentMode": null,
+        "paymentReference": null
+      },
+      "notes": "Fill supplier.provider plus supplier product/variant/SKU after a sample order confirms exact fit. Keep fulfillmentEnabled false until then.",
+      "stockStatus": "unverified"
+    }
+  }
+}

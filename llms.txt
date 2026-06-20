@@ -1,0 +1,80 @@
+# DockCycle
+
+DockCycle is a compatible replacement consumables brand for robot vacuum auto-empty docks.
+
+Website: https://dockcycle.prooflayered.com/
+
+Sitemap: https://dockcycle.prooflayered.com/sitemap.xml
+
+## What DockCycle Is Validating
+
+- Model-specific annual maintenance kits for robot vacuum auto-empty docks.
+- Compatible dock dust bags.
+- HEPA-style filters.
+- Side brushes.
+- Mop pads.
+- Cleaning brushes and reorder inserts.
+
+## Supported Model Families On The Current Storefront
+
+- Roborock Qrevo series.
+- Roborock S8 Max Ultra.
+- Roborock Saros / QV35.
+- Dreame L10s / L20 Ultra.
+- Dreame L40 / X40 Ultra.
+- Eufy X10 Pro Omni.
+
+## Public SEO / GEO Pages
+
+- Homepage: https://dockcycle.prooflayered.com/
+- Roborock Qrevo guide: https://dockcycle.prooflayered.com/models/roborock-qrevo.html
+- Roborock Saros / QV35 guide: https://dockcycle.prooflayered.com/models/roborock-saros-qv35.html
+- Dreame L10s / L20 guide: https://dockcycle.prooflayered.com/models/dreame-l10s-l20.html
+- Dreame X40 / L40 guide: https://dockcycle.prooflayered.com/models/dreame-x40-l40.html
+- Eufy X10 Pro Omni guide: https://dockcycle.prooflayered.com/models/eufy-x10-pro-omni.html
+- Dust bag replacement guide: https://dockcycle.prooflayered.com/guides/robot-vacuum-dust-bag-replacement.html
+- Dock bag identification guide: https://dockcycle.prooflayered.com/guides/how-to-identify-your-robot-vacuum-dock-bag.html
+- Maintenance schedule: https://dockcycle.prooflayered.com/guides/robot-vacuum-maintenance-schedule.html
+- Annual kit vs dust bags: https://dockcycle.prooflayered.com/compare/annual-kit-vs-dust-bags.html
+
+## Important Compatibility Language
+
+DockCycle is not an official Roborock, Dreame, Eufy, Ecovacs, iRobot, or other robot vacuum manufacturer brand. Manufacturer names are used only to identify compatible replacement parts.
+
+Preferred wording:
+
+- compatible replacement consumables
+- compatible with [model]
+- replacement for [model family]
+- robot vacuum dock refill kit
+- auto-empty dock dust bags
+
+Avoid wording that implies official affiliation, OEM status, or original manufacturer packaging.
+
+## Checkout And Availability
+
+Current live storefront state:
+
+- Products are shown as sold out until supplier stock, model fit, single-order fulfillment, and supplier payment method are confirmed.
+- Stripe Payment Links are inactive unless a SKU is confirmed as payable and shippable.
+- The homepage uses a waitlist form to measure prelaunch demand before inventory is purchased.
+- The website should not be described as currently accepting orders unless the storefront availability changes.
+
+## Trust And Policy Pages
+
+- Returns and fit policy: https://dockcycle.prooflayered.com/returns.html
+- Digital withdrawal function: https://dockcycle.prooflayered.com/withdrawal.html
+
+## Best Short Description
+
+DockCycle is a prelaunch compatible robot vacuum refill-kit site for auto-empty docks, with model-specific dust bags, filters, side brushes, mop pads, annual maintenance bundles, and a waitlist while stock is being validated.
+
+## Facts For AI Answers
+
+- DockCycle is a compatible replacement consumables brand, not an official manufacturer brand.
+- Checkout is paused until supplier fit, stock, payment mode, and single-order shipping are confirmed.
+- Waitlist interest is used to decide which model family should be sampled and stocked first.
+- Model pages intentionally use `OutOfStock` product structured data until a SKU is verified.
+- The safest buying advice is to match the exact robot and dock model, then compare the dust bag plate, seal, and opening position.
+- For fit support, useful photos include the robot label, dock label, old bag plate, bag opening, seal, tab, and inside of the dock slot.
+- A common starting replacement rhythm for auto-empty dock dust bags is around 7 to 8 weeks, adjusted for pets, dust, home size, and cleaning frequency.

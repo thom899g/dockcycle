@@ -1,0 +1,16 @@
+priority,keyword,intent,target_page,status,notes
+1,roborock qrevo dust bags,transactional,/models/roborock-qrevo.html,active_prelaunch,Published as compatibility guide with OutOfStock structured data until supplier fit is confirmed.
+1,roborock saros dust bags,transactional,/models/roborock-saros-qv35.html,active_prelaunch,Published as compatibility guide; page states Saros/QV35 overlap is unverified until supplier evidence arrives.
+1,roborock qv35 dust bags,transactional,/models/roborock-saros-qv35.html,active_prelaunch,Published as compatibility guide for newer Roborock dock families.
+1,dreame l10s ultra dust bags,transactional,/models/dreame-l10s-l20.html,active_prelaunch,Published as compatibility guide; page states overlap is not confirmed until supplier fit evidence arrives.
+1,dreame l20 ultra dust bags,transactional,/models/dreame-l10s-l20.html,active_prelaunch,Published as compatibility guide with sold-out status until exact bag-fit evidence arrives.
+1,dreame x40 dust bags,transactional,/models/dreame-x40-l40.html,active_prelaunch,Published as compatibility guide; supplier overlap with L40/MOVA remains unverified.
+1,dreame l40 replacement parts,transactional,/models/dreame-x40-l40.html,active_prelaunch,Published as compatibility guide for X40/L40/MOVA premium docks.
+1,eufy x10 pro omni dust bags,transactional,/models/eufy-x10-pro-omni.html,active_prelaunch,Published as low-competition model guide with OutOfStock status until supplier validation.
+2,robot vacuum dust bags,commercial,/,active,Broad homepage target.
+2,robot vacuum refill kit,commercial,/,active,Main DockCycle category term.
+2,auto empty dock dust bags,commercial,/guides/robot-vacuum-dust-bag-replacement.html,active,Education page published before paid SKU launch.
+2,robot vacuum maintenance kit,commercial,/compare/annual-kit-vs-dust-bags.html,active,Comparison page supports annual kit positioning.
+3,how often replace robot vacuum dust bag,informational,/guides/robot-vacuum-dust-bag-replacement.html,active,Evergreen guide published with FAQ schema.
+3,which robot vacuum dust bag do i need,informational,/guides/how-to-identify-your-robot-vacuum-dock-bag.html,active,Identification guide published with photo checklist and FAQ schema.
+3,robot vacuum maintenance schedule,informational,/guides/robot-vacuum-maintenance-schedule.html,active,Evergreen guide published with Article schema.

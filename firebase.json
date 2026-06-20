@@ -1,0 +1,48 @@
+{
+  "hosting": {
+    "target": "dockcycle",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "**/.*",
+      "**/node_modules/**",
+      "webhook/**",
+      "operations/**"
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(js|css|png|svg)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public,max-age=3600"
+          }
+        ]
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "/api/withdrawal",
+        "run": {
+          "serviceId": "dockcycle-webhook",
+          "region": "europe-west1"
+        }
+      },
+      {
+        "source": "/api/waitlist",
+        "run": {
+          "serviceId": "dockcycle-webhook",
+          "region": "europe-west1"
+        }
+      },
+      {
+        "source": "/api/stripe/webhook",
+        "run": {
+          "serviceId": "dockcycle-webhook",
+          "region": "europe-west1"
+        }
+      }
+    ]
+  }
+}

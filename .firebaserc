@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "prooflayered"
+  },
+  "targets": {
+    "prooflayered": {
+      "hosting": {
+        "dockcycle": [
+          "dockcycle-prooflayered"
+        ]
+      }
+    }
+  }
+}

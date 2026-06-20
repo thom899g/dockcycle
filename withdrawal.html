@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Use DockCycle's digital withdrawal function to withdraw an eligible online purchase."
+    />
+    <title>Withdraw Purchase | DockCycle</title>
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://dockcycle.prooflayered.com/withdrawal.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="DockCycle" />
+    <meta property="og:url" content="https://dockcycle.prooflayered.com/withdrawal.html" />
+    <meta property="og:title" content="Withdraw Purchase | DockCycle" />
+    <meta
+      property="og:description"
+      content="Use DockCycle's digital withdrawal function to withdraw an eligible online purchase."
+    />
+    <meta
+      property="og:image"
+      content="https://dockcycle.prooflayered.com/assets/dockcycle-kit-hero.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Withdraw Purchase | DockCycle" />
+    <meta
+      name="twitter:description"
+      content="Use DockCycle's digital withdrawal function to withdraw an eligible online purchase."
+    />
+    <meta
+      name="twitter:image"
+      content="https://dockcycle.prooflayered.com/assets/dockcycle-kit-hero.png"
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://dockcycle.prooflayered.com/withdrawal.html#webpage",
+        "url": "https://dockcycle.prooflayered.com/withdrawal.html",
+        "name": "Withdraw Purchase | DockCycle",
+        "description": "Use DockCycle's digital withdrawal function to withdraw an eligible online purchase.",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "DockCycle",
+          "url": "https://dockcycle.prooflayered.com/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header is-scrolled">
+      <a class="brand" href="index.html" aria-label="DockCycle home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span>
+        </span>
+        <span>DockCycle</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#shop">Shop</a>
+        <a href="returns.html">Returns</a>
+        <a href="withdrawal.html">Withdraw purchase</a>
+      </nav>
+    </header>
+
+    <main class="policy-main">
+      <section class="policy-hero" aria-labelledby="withdrawal-title">
+        <p class="eyebrow">Digital withdrawal</p>
+        <h1 id="withdrawal-title">Withdraw an eligible online purchase.</h1>
+        <p>
+          Use this function to notify DockCycle that you want to exercise a
+          statutory right of withdrawal for an eligible order. This is separate
+          from wrong-fit or defective-item support.
+        </p>
+      </section>
+
+      <section class="withdrawal-shell" aria-label="Digital withdrawal form">
+        <form class="withdrawal-form" data-withdrawal-form>
+          <div class="form-grid" data-withdrawal-step="details">
+            <label>
+              Name
+              <input name="customerName" autocomplete="name" required />
+            </label>
+            <label>
+              Email
+              <input name="customerEmail" type="email" autocomplete="email" required />
+            </label>
+            <label>
+              Order reference
+              <input
+                name="orderReference"
+                placeholder="Stripe receipt, invoice, or order email reference"
+                required
+              />
+            </label>
+            <label>
+              Product details
+              <textarea
+                name="productDetails"
+                placeholder="Example: DockCycle annual kit for Roborock Qrevo"
+                required
+              ></textarea>
+            </label>
+            <label>
+              Optional note
+              <textarea
+                name="reason"
+                placeholder="You do not need to give a reason for a withdrawal, but you can add context if useful."
+              ></textarea>
+            </label>
+            <button class="button primary" type="submit">Continue to confirmation</button>
+          </div>
+
+          <div class="confirmation-step" data-withdrawal-step="confirm" hidden>
+            <h2>Confirm withdrawal</h2>
+            <p>
+              Review the details below. Submitting this form sends your
+              withdrawal request to DockCycle.
+            </p>
+            <dl class="review-list" data-withdrawal-review></dl>
+            <label class="check-row">
+              <input name="acknowledged" type="checkbox" required />
+              I confirm that I want to withdraw this eligible online purchase.
+            </label>
+            <div class="form-actions">
+              <button class="button secondary" type="button" data-withdrawal-back>Back</button>
+              <button class="button primary" type="button" data-withdrawal-confirm>
+                Confirm withdrawal
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <div class="withdrawal-result" data-withdrawal-result hidden></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand footer-brand" href="index.html" aria-label="DockCycle home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+          </span>
+          <span>DockCycle</span>
+        </a>
+        <p>
+          Compatible robot vacuum consumables for auto-empty docks. No affiliation
+          with Roborock, Dreame, Eufy, Ecovacs, iRobot, or other manufacturers.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="returns.html">Returns & fit policy</a>
+        <a href="withdrawal.html">Withdraw purchase</a>
+      </div>
+    </footer>
+
+    <script src="withdrawal.js"></script>
+  </body>
+</html>
