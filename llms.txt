@@ -4,6 +4,8 @@ DockCycle is a compatible replacement consumables brand for robot vacuum auto-em
 
 Website: https://dockcycle.prooflayered.com/
 
+Source repository: https://github.com/thom899g/dockcycle
+
 Sitemap: https://dockcycle.prooflayered.com/sitemap.xml
 
 ## What DockCycle Is Validating

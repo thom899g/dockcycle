@@ -207,3 +207,26 @@ Start with channels where compatibility confusion is visible:
 - Waitlist or contact requests by model.
 - Supplier-confirmed SKU count.
 - Wrong-fit support rate after launch.
+
+## Daily Audit Log
+
+### 2026-06-20 — Full SEO/GEO automation run (manual batch)
+
+Repository connected: `https://github.com/thom899g/dockcycle` (branch `main`).
+
+| Automation | Result |
+|------------|--------|
+| Technical SEO audit | Verified titles, meta descriptions, canonicals, and robots on all 12 public pages. No blocking issues found. |
+| Sitemap & crawl health | `sitemap.xml` lastmod refreshed to 2026-06-20. `robots.txt` OK. No orphan pages. |
+| Structured data | Fixed maintenance guide JSON-LD to use `@graph` with Article + FAQPage. Model pages retain `OutOfStock` offers. |
+| GEO facts sync | `llms.txt` updated with GitHub source repo URL. On-page facts remain aligned with sold-out prelaunch state. |
+| Internal linking | Added cross-links on Qrevo, Eufy, and maintenance schedule pages (Saros, X40, identify guide, annual kit). |
+| Keyword gap scan | Homepage meta now includes "compatible" + refill kit wording. Maintenance page targets filter replacement keyword via new FAQ. |
+| Prelaunch copy guard | No forbidden OEM/buy-now violations. `fulfillment-availability.js` still marks all SKUs sold out. |
+| Model page rotation (Sat) | Enriched `roborock-qrevo.html` and `roborock-saros-qv35.html` with additional FAQs and JSON-LD. |
+| Guide enrichment | Added filter and mop-pad FAQs to maintenance schedule guide. |
+| OG & social meta | Added missing `twitter:title`, `twitter:description`, and `twitter:image` on model, guide, and compare pages. |
+| SEO roadmap | Blocked: `dreame-x50-l50`, `roborock-saros-z70`, and blind-dropshipping guide still need supplier evidence (see `operations/alibaba-access-status.md`). |
+| Social-to-SEO draft | Drafted week-1 TikTok script in `operations/social-content-calendar.csv`. |
+
+Next scheduled cloud run: enable Cursor Automations on `thom899g/dockcycle` with prompts in `.cursor/automation-prompts/`.

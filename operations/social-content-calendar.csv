@@ -1,5 +1,5 @@
-week,channel,post_type,hook,asset_needed,cta,status
-1,TikTok,short video,"Your robot vacuum dock bag may be full before the app tells you.",Sample dock footage or simple product mockup,"Comment your robot model.",planned
+week,channel,post_type,hook,asset_needed,cta,status,linked_page,draft_notes
+1,TikTok,short video,"Your robot vacuum dock bag may be full before the app tells you.",Sample dock footage or simple product mockup,"Comment your robot model.",drafted,/guides/robot-vacuum-dust-bag-replacement.html,"15s script: Show dock indicator vs full bag. Hook: app says OK but suction dropped. CTA: comment your robot model + link to dust bag replacement guide in bio. No buy-now language."
 1,Instagram Reel,short video,"The 30-second auto-empty dock refill check.",Close-up of bag/filter/brush layout,"Save this before your next refill.",planned
 1,Pinterest,checklist,"Robot vacuum maintenance schedule: 30 / 60 / 90 days.",Checklist graphic,"Pin for your next cleaning reset.",planned
 1,Reddit/community,helpful answer,"How to avoid buying the wrong robot vacuum dock bag.",No promotional image,"Ask for dock/model number before buying.",planned
